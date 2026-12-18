@@ -30,11 +30,11 @@
 <table>
   <tr>
     <td align="center" width="30%">
-      <img src="https://raw.githubusercontent.com/bisnorgit/Bisnor/main/site/assets/home.webp" alt="صفحهٔ خانهٔ بیسنور" width="240"><br>
+      <img src="https://raw.githubusercontent.com/bisnorgit/Bisnor/main/platforms/web/site/assets/home.webp" alt="صفحهٔ خانهٔ بیسنور" width="240"><br>
       <sub><b>خانه و پیشنهادها</b></sub>
     </td>
     <td align="center" width="30%">
-      <img src="https://raw.githubusercontent.com/bisnorgit/Bisnor/main/site/assets/explore.webp" alt="جست‌وجو و مرور در بیسنور" width="240"><br>
+      <img src="https://raw.githubusercontent.com/bisnorgit/Bisnor/main/platforms/web/site/assets/explore.webp" alt="جست‌وجو و مرور در بیسنور" width="240"><br>
       <sub><b>جست‌وجو و کشف</b></sub>
     </td>
   </tr>
